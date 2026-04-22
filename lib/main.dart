@@ -1,9 +1,9 @@
-import 'package:counter_appv2/config/theme/app_theme.dart';
-import 'package:counter_appv2/presentation/screen/home_screen.dart';
 import 'package:flutter/material.dart';
+import 'config/theme/app_theme.dart';
+import 'presentation/screen/home_screen.dart';
 
 void main() {
-  runApp(MyApp());
+  runApp(const MyApp());
 }
 
 class MyApp extends StatelessWidget {
@@ -13,9 +13,13 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      theme: AppTheme(selectedColor: 3).theme(),
       title: 'CounterJG',
-      home: Homescreen(),
+
+      /// TEMA
+      theme: AppTheme(selectedColor: 3).theme(),
+
+      /// PANTALLA INICIAL
+      home: const Homescreen(),
     );
   }
 }
